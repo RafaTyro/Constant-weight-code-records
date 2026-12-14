@@ -60,3 +60,11 @@ Word lists in hexadecimal, one word per line, bit i = coordinate i, named
 Rafael Portugal Porto, with AI assistants (Claude on the local machine,
 Claude Duet, and Atlas) — a human directing the search, machines doing
 the searching, and independent verification before anything was claimed.
+
+## Related publication
+
+The 22 improved lower bounds for A(n,4,w) published on 13 December 2026
+are archived on Zenodo:
+
+- [Improved lower bounds for A(n,4,w): 22 constant weight codes](https://zenodo.org/records/25155105)
+- DOI: [10.5281/zenodo.25155105](https://doi.org/10.5281/zenodo.25155105)
