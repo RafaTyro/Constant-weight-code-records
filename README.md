@@ -137,6 +137,18 @@ please cite this repository:
 > Porto, R. P. (2026). *Constant weight code records* (v1.0) [Data set].
 > GitHub. https://github.com/RafaTyro/Constant-weight-code-records
 
+```bibtex
+@misc{porto_2026_constant_weight_code_records,
+  author       = {Porto, Rafael Portugal},
+  title        = {{Constant weight code records}},
+  month        = dec,
+  year         = {2026},
+  publisher    = {GitHub},
+  version      = {v1.0},
+  url          = {https://github.com/RafaTyro/Constant-weight-code-records}
+}
+```
+
 The 22 codes with minimum distance d = 4 are archived on Zenodo:
 
 > Porto, R. P. (2026). *Improved lower bounds for A(n,4,w): 22 constant
