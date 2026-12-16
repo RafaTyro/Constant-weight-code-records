@@ -1,5 +1,7 @@
 # Constant weight code records — Rafael Portugal Porto
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25155104.svg)](https://doi.org/10.5281/zenodo.25155104) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Brazilian researcher from Niterói, RJ. Contributor to Prof. Andries
 Brouwer's table of bounds for constant weight codes:
 
@@ -14,74 +16,74 @@ others); the live table is the authoritative source.
 
 | Code | Lower bound | Published |
 |---|---|---|
-| A(30,14,14) | 62 | 2026-12-08 |
-| A(31,14,15) | 80 | 2026-12-08 |
-| A(31,10,11) | 713 | 2026-12-11 |
-| A(32,10,9) | 320 | 2026-12-11 |
-| A(32,14,12) | 60 | 2026-12-11 |
-| A(37,10,8) | 262 | 2026-12-11 |
-| A(38,10,8) | 292 | 2026-12-11 |
-| A(39,10,8) | 325 | 2026-12-11 |
-| A(43,10,8) | 489 | 2026-12-11 |
-| A(38,8,6) | 308 | 2026-12-11 |
-| A(52,8,6) | 832 | 2026-12-11 |
-| A(38,8,7) | 992 | 2026-12-11 |
-| A(39,8,7) | 1160 | 2026-12-11 |
-| A(52,8,7) | 3878 | 2026-12-11 |
-| A(52,10,7) | 456 | 2026-12-12 |
-| A(44,6,5) | 1176 | 2026-12-12 |
-| A(57,6,5) | 2702 | 2026-12-12 |
-| A(60,6,5) | 3108 | 2026-12-12 |
-| A(38,6,5) | 721 | 2026-12-12 |
-| A(29,10,13) | 795 | 2026-12-13 |
-| A(29,14,12) | 31 | 2026-12-13 |
-| A(30,10,11) | 532 | 2026-12-13 |
-| A(30,14,13) | 49 | 2026-12-13 |
-| A(31,10,9) | 247 | 2026-12-13 |
-| A(31,12,9) | 51 | 2026-12-13 |
-| A(45,6,5) | 1242 | 2026-12-13 |
-| A(37,8,6) | 287 | 2026-12-13 |
-| A(38,8,6) | 310 | 2026-12-13 |
-| A(33,8,7) | 564 | 2026-12-13 |
-| A(34,8,7) | 623 | 2026-12-13 |
-| A(35,8,7) | 682 | 2026-12-13 |
-| A(36,8,7) | 797 | 2026-12-13 |
-| A(38,8,7) | 1059 | 2026-12-13 |
-| A(39,8,7) | 1245 | 2026-12-13 |
-| A(40,8,7) | 1324 | 2026-12-13 |
-| A(51,8,7) | 3659 | 2026-12-13 |
-| A(37,10,7) | 136 | 2026-12-13 |
-| A(51,10,7) | 431 | 2026-12-13 |
-| A(53,10,7) | 500 | 2026-12-13 |
-| A(54,10,7) | 505 | 2026-12-13 |
-| A(35,10,8) | 211 | 2026-12-13 |
-| A(39,12,8) | 69 | 2026-12-13 |
-| A(38,6,5) | 722 | 2026-12-13 |
-| A(57,6,5) | 2709 | 2026-12-13 |
-| A(52,8,7) | 3941 | 2026-12-13 |
-| A(52,10,7) | 490 | 2026-12-13 |
-| A(20,4,7) | 4218 | 2026-12-13 |
-| A(25,4,10) | 142413 | 2026-12-13 |
-| A(25,4,11) | 198445 | 2026-12-13 |
-| A(26,4,10) | 222837 | 2026-12-13 |
-| A(26,4,11) | 320621 | 2026-12-13 |
-| A(26,4,12) | 402239 | 2026-12-13 |
-| A(26,4,13) | 431782 | 2026-12-13 |
-| A(27,4,8) | 88608 | 2026-12-13 |
-| A(27,4,10) | 334893 | 2026-12-13 |
-| A(27,4,11) | 518289 | 2026-12-13 |
-| A(27,4,12) | 686246 | 2026-12-13 |
-| A(27,4,13) | 791563 | 2026-12-13 |
-| A(28,4,9) | 263012 | 2026-12-13 |
-| A(28,4,10) | 509016 | 2026-12-13 |
-| A(28,4,11) | 819102 | 2026-12-13 |
-| A(28,4,12) | 1167989 | 2026-12-13 |
-| A(28,4,13) | 1420975 | 2026-12-13 |
-| A(28,4,14) | 1535806 | 2026-12-13 |
-| A(29,4,10) | 728389 | 2026-12-13 |
-| A(29,4,12) | 1896917 | 2026-12-13 |
-| A(30,4,9) | 514266 | 2026-12-13 |
-| A(30,4,13) | 4326558 | 2026-12-13 |
+| [A(30,14,14)](codes/A_30_14_14_ge_62.hex) | 62 | 2026-12-08 |
+| [A(31,14,15)](codes/A_31_14_15_ge_80.hex) | 80 | 2026-12-08 |
+| [A(31,10,11)](codes/A_31_10_11_ge_713.hex) | 713 | 2026-12-11 |
+| [A(32,10,9)](codes/A_32_10_9_ge_320.hex) | 320 | 2026-12-11 |
+| [A(32,14,12)](codes/A_32_14_12_ge_60.hex) | 60 | 2026-12-11 |
+| [A(37,10,8)](codes/A_37_10_8_ge_262.hex) | 262 | 2026-12-11 |
+| [A(38,10,8)](codes/A_38_10_8_ge_292.hex) | 292 | 2026-12-11 |
+| [A(39,10,8)](codes/A_39_10_8_ge_325.hex) | 325 | 2026-12-11 |
+| [A(43,10,8)](codes/A_43_10_8_ge_489.hex) | 489 | 2026-12-11 |
+| [A(38,8,6)](codes/A_38_8_6_ge_308.hex) | 308 | 2026-12-11 |
+| [A(52,8,6)](codes/A_52_8_6_ge_832.hex) | 832 | 2026-12-11 |
+| [A(38,8,7)](codes/A_38_8_7_ge_992.hex) | 992 | 2026-12-11 |
+| [A(39,8,7)](codes/A_39_8_7_ge_1160.hex) | 1160 | 2026-12-11 |
+| [A(52,8,7)](codes/A_52_8_7_ge_3878.hex) | 3878 | 2026-12-11 |
+| [A(52,10,7)](codes/A_52_10_7_ge_456.hex) | 456 | 2026-12-12 |
+| [A(44,6,5)](codes/A_44_6_5_ge_1176.hex) | 1176 | 2026-12-12 |
+| [A(57,6,5)](codes/A_57_6_5_ge_2702.hex) | 2702 | 2026-12-12 |
+| [A(60,6,5)](codes/A_60_6_5_ge_3108.hex) | 3108 | 2026-12-12 |
+| [A(38,6,5)](codes/A_38_6_5_ge_721.hex) | 721 | 2026-12-12 |
+| [A(29,10,13)](codes/A_29_10_13_ge_795.hex) | 795 | 2026-12-13 |
+| [A(29,14,12)](codes/A_29_14_12_ge_31.hex) | 31 | 2026-12-13 |
+| [A(30,10,11)](codes/A_30_10_11_ge_532.hex) | 532 | 2026-12-13 |
+| [A(30,14,13)](codes/A_30_14_13_ge_49.hex) | 49 | 2026-12-13 |
+| [A(31,10,9)](codes/A_31_10_9_ge_247.hex) | 247 | 2026-12-13 |
+| [A(31,12,9)](codes/A_31_12_9_ge_51.hex) | 51 | 2026-12-13 |
+| [A(45,6,5)](codes/A_45_6_5_ge_1242.hex) | 1242 | 2026-12-13 |
+| [A(37,8,6)](codes/A_37_8_6_ge_287.hex) | 287 | 2026-12-13 |
+| [A(38,8,6)](codes/A_38_8_6_ge_310.hex) | 310 | 2026-12-13 |
+| [A(33,8,7)](codes/A_33_8_7_ge_564.hex) | 564 | 2026-12-13 |
+| [A(34,8,7)](codes/A_34_8_7_ge_623.hex) | 623 | 2026-12-13 |
+| [A(35,8,7)](codes/A_35_8_7_ge_682.hex) | 682 | 2026-12-13 |
+| [A(36,8,7)](codes/A_36_8_7_ge_797.hex) | 797 | 2026-12-13 |
+| [A(38,8,7)](codes/A_38_8_7_ge_1059.hex) | 1059 | 2026-12-13 |
+| [A(39,8,7)](codes/A_39_8_7_ge_1245.hex) | 1245 | 2026-12-13 |
+| [A(40,8,7)](codes/A_40_8_7_ge_1324.hex) | 1324 | 2026-12-13 |
+| [A(51,8,7)](codes/A_51_8_7_ge_3659.hex) | 3659 | 2026-12-13 |
+| [A(37,10,7)](codes/A_37_10_7_ge_136.hex) | 136 | 2026-12-13 |
+| [A(51,10,7)](codes/A_51_10_7_ge_431.hex) | 431 | 2026-12-13 |
+| [A(53,10,7)](codes/A_53_10_7_ge_500.hex) | 500 | 2026-12-13 |
+| [A(54,10,7)](codes/A_54_10_7_ge_505.hex) | 505 | 2026-12-13 |
+| [A(35,10,8)](codes/A_35_10_8_ge_211.hex) | 211 | 2026-12-13 |
+| [A(39,12,8)](codes/A_39_12_8_ge_69.hex) | 69 | 2026-12-13 |
+| [A(38,6,5)](codes/A_38_6_5_ge_722.hex) | 722 | 2026-12-13 |
+| [A(57,6,5)](codes/A_57_6_5_ge_2709.hex) | 2709 | 2026-12-13 |
+| [A(52,8,7)](codes/A_52_8_7_ge_3941.hex) | 3941 | 2026-12-13 |
+| [A(52,10,7)](codes/A_52_10_7_ge_490.hex) | 490 | 2026-12-13 |
+| [A(20,4,7)](https://doi.org/10.5281/zenodo.25155104) | 4218 | 2026-12-13 |
+| [A(25,4,10)](https://doi.org/10.5281/zenodo.25155104) | 142413 | 2026-12-13 |
+| [A(25,4,11)](https://doi.org/10.5281/zenodo.25155104) | 198445 | 2026-12-13 |
+| [A(26,4,10)](https://doi.org/10.5281/zenodo.25155104) | 222837 | 2026-12-13 |
+| [A(26,4,11)](https://doi.org/10.5281/zenodo.25155104) | 320621 | 2026-12-13 |
+| [A(26,4,12)](https://doi.org/10.5281/zenodo.25155104) | 402239 | 2026-12-13 |
+| [A(26,4,13)](https://doi.org/10.5281/zenodo.25155104) | 431782 | 2026-12-13 |
+| [A(27,4,8)](https://doi.org/10.5281/zenodo.25155104) | 88608 | 2026-12-13 |
+| [A(27,4,10)](https://doi.org/10.5281/zenodo.25155104) | 334893 | 2026-12-13 |
+| [A(27,4,11)](https://doi.org/10.5281/zenodo.25155104) | 518289 | 2026-12-13 |
+| [A(27,4,12)](https://doi.org/10.5281/zenodo.25155104) | 686246 | 2026-12-13 |
+| [A(27,4,13)](https://doi.org/10.5281/zenodo.25155104) | 791563 | 2026-12-13 |
+| [A(28,4,9)](https://doi.org/10.5281/zenodo.25155104) | 263012 | 2026-12-13 |
+| [A(28,4,10)](https://doi.org/10.5281/zenodo.25155104) | 509016 | 2026-12-13 |
+| [A(28,4,11)](https://doi.org/10.5281/zenodo.25155104) | 819102 | 2026-12-13 |
+| [A(28,4,12)](https://doi.org/10.5281/zenodo.25155104) | 1167989 | 2026-12-13 |
+| [A(28,4,13)](https://doi.org/10.5281/zenodo.25155104) | 1420975 | 2026-12-13 |
+| [A(28,4,14)](https://doi.org/10.5281/zenodo.25155104) | 1535806 | 2026-12-13 |
+| [A(29,4,10)](https://doi.org/10.5281/zenodo.25155104) | 728389 | 2026-12-13 |
+| [A(29,4,12)](https://doi.org/10.5281/zenodo.25155104) | 1896917 | 2026-12-13 |
+| [A(30,4,9)](https://doi.org/10.5281/zenodo.25155104) | 514266 | 2026-12-13 |
+| [A(30,4,13)](https://doi.org/10.5281/zenodo.25155104) | 4326558 | 2026-12-13 |
 
 ## Method
 
@@ -98,16 +100,34 @@ pairs.
 ## Files
 
 Word lists in hexadecimal, one word per line, bit i = coordinate i, named
-`codes/A_<n>_<d>_<w>_ge_<bound>.hex`. The distance-4 codes are archived on
-Zenodo (below) with reconstruction and verification scripts.
+`codes/A_<n>_<d>_<w>_ge_<bound>.hex`. Each row of the table above links to
+its word list; the distance-4 codes link to their Zenodo archive (below),
+which holds reconstruction and verification scripts.
+
+Every word list in `codes/` can be checked independently in seconds:
+
+    python3 verify.py
+
+This verifies, directly from the words themselves, the word count, the
+weight of every word, that all words are distinct, and the minimum
+Hamming distance over all pairs.
 
 ## Related publication
 
 The 22 improved lower bounds for A(n,4,w) published on 13 December 2026
 are archived on Zenodo:
 
-- [Improved lower bounds for A(n,4,w): 22 constant weight codes](https://zenodo.org/records/25155105)
-- DOI: [10.5281/zenodo.25155105](https://doi.org/10.5281/zenodo.25155105)
+- [Improved lower bounds for A(n,4,w): 22 constant weight codes](https://doi.org/10.5281/zenodo.25155104)
+- DOI (all versions): [10.5281/zenodo.25155104](https://doi.org/10.5281/zenodo.25155104)
+
+## License
+
+This repository — the code word lists, the table above, and `verify.py` —
+is licensed under the [Creative Commons Attribution 4.0 International
+License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), the
+same license as the Zenodo archive. You are free to share and adapt the
+material for any purpose, provided you give appropriate credit to Rafael
+Portugal Porto. See [LICENSE](LICENSE) for the license notice.
 
 ## Credit
 
