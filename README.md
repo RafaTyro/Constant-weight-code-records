@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25155104.svg)](https://doi.org/10.5281/zenodo.25155104) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
+**Status:** 68 improvements published in Prof. Brouwer's table under the label **Por** (8–13 December 2026) · Zenodo archive for the 22 distance-4 codes · CC BY 4.0 · independent Python verifier included.
+
 Brazilian researcher from Niterói, RJ. Contributor to Prof. Andries
 Brouwer's table of bounds for constant weight codes:
 
@@ -13,6 +15,13 @@ accepted and published them under the label **Por**. The table below lists
 every published improvement, exactly as published — nothing still awaiting
 publication is included. Some entries were later improved again (by me or by
 others); the live table is the authoritative source.
+
+A binary constant weight code with parameters (n, d, w) is a set
+C of binary vectors of length n (elements of F2^n), each of Hamming
+weight exactly w, with Hamming distance at least d between any two
+distinct codewords. A(n, d, w) denotes the largest possible size of
+such a code; each entry below is a lower bound, A(n, d, w) >= bound,
+witnessed by an explicit word list.
 
 | Code | Lower bound | Published | Source |
 |---|---|---|---|
@@ -104,7 +113,7 @@ Word lists in hexadecimal, one word per line, bit i = coordinate i, named
 its word list; the distance-4 codes link to their Zenodo archive (below),
 which holds reconstruction and verification scripts.
 
-Every word list in `codes/` can be checked independently in seconds:
+Every word list in `codes/` can be checked independently. `verify.py` is pure Python 3 with no external dependencies; the full run over all 46 files takes about 20 seconds:
 
     python3 verify.py
 
@@ -129,7 +138,18 @@ are archived on Zenodo:
 - [Improved lower bounds for A(n,4,w): 22 constant weight codes](https://doi.org/10.5281/zenodo.25155104)
 - DOI (all versions): [10.5281/zenodo.25155104](https://doi.org/10.5281/zenodo.25155104)
 
+Scope note: the Zenodo archive covers the 22 distance-4 codes, which
+Prof. Brouwer asked to be published externally and referenced from his
+table. This repository holds the complete, updated set of published
+improvements (68 entries, including those 22).
+
 ## Citation
+
+In Prof. Brouwer's table
+([aeb.win.tue.nl/codes/Andw.html](https://aeb.win.tue.nl/codes/Andw.html)),
+these results carry the label **Por** (Rafael Portugal Porto), accepted
+and published 8–13 December 2026; the Published column above gives the
+date of each entry.
 
 If you use these codes or the verification script in your research,
 please cite this repository:
