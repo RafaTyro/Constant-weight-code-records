@@ -129,6 +129,31 @@ are archived on Zenodo:
 - [Improved lower bounds for A(n,4,w): 22 constant weight codes](https://doi.org/10.5281/zenodo.25155104)
 - DOI (all versions): [10.5281/zenodo.25155104](https://doi.org/10.5281/zenodo.25155104)
 
+## Citation
+
+If you use these codes or the verification script in your research,
+please cite this repository:
+
+> Porto, R. P. (2026). *Constant weight code records* (v1.0) [Data set].
+> GitHub. https://github.com/RafaTyro/Constant-weight-code-records
+
+The 22 codes with minimum distance d = 4 are archived on Zenodo:
+
+> Porto, R. P. (2026). *Improved lower bounds for A(n,4,w): 22 constant
+> weight codes* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25155104
+
+```bibtex
+@dataset{porto_2026_constant_weight_codes_d4,
+  author    = {Porto, Rafael Portugal},
+  title     = {{Improved lower bounds for A(n,4,w): 22 constant weight codes}},
+  month     = dec,
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25155104},
+  url       = {https://doi.org/10.5281/zenodo.25155104}
+}
+```
+
 ## License
 
 This repository — the code word lists, the table above, and `verify.py` —

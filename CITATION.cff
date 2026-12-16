@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these codes or the verification script in your research, please cite this repository."
+title: "Constant weight code records"
+authors:
+  - family-names: "Porto"
+    given-names: "Rafael Portugal"
+version: "v1.0"
+date-released: "2026-12-16"
+url: "https://github.com/RafaTyro/Constant-weight-code-records"
+repository-code: "https://github.com/RafaTyro/Constant-weight-code-records"
+license: "CC-BY-4.0"
+keywords:
+  - coding theory
+  - constant weight codes
+  - combinatorics
+  - combinatorial optimization
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25155104"
+    description: "Zenodo archive of the 22 codes with minimum distance d = 4"
