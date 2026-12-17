@@ -1,11 +1,8 @@
-> [!IMPORTANT]
-> **Exact value reached: A(60,10,6) = 110.** This construction reaches the known upper bound, so the value is exact. Prof. Brouwer highlighted this in his reply, noting that the upper bound for A(60,10,6) had been reached. Code: codes/A_60_10_6_ge_110.hex
-
 # Constant weight code records — Rafael Portugal Porto
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25155104-blue.svg)](https://doi.org/10.5281/zenodo.25155104) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-**Status:** 78 improvements published in Prof. Brouwer's table under the label **Por** (8–17 December 2026), including the exact value A(60,10,6) = 110 · Zenodo archive for the 22 distance-4 codes · CC BY 4.0 · independent Python verifier included.
+**Status:** 82 improvements published in Prof. Brouwer's table under the label **Por** (8–17 December 2026), including the exact value A(60,10,6) = 110 · Zenodo archive for the 22 distance-4 codes · CC BY 4.0 · independent Python verifier included.
 
 Brazilian researcher from Niterói, RJ. Contributor to Prof. Andries
 Brouwer's table of bounds for constant weight codes:
@@ -98,8 +95,12 @@ witnessed by an explicit word list.
 | [A(30,4,13)](https://doi.org/10.5281/zenodo.25155104) | 4326558 | 2026-12-13 | Zenodo |
 | [A(30,8,7)](codes/A_30_8_7_ge_414.hex) | 414 | 2026-12-17 | GitHub |
 | [A(35,12,12)](codes/A_35_12_12_ge_725.hex) | 725 | 2026-12-17 | GitHub |
+| [A(36,12,12)](codes/A_36_12_12_ge_1125.hex) | 1125 | 2026-12-17 | GitHub |
 | [A(60,10,6)](codes/A_60_10_6_ge_110.hex) | 110 (exact) | 2026-12-17 | GitHub |
 | [A(35,14,14)](codes/A_35_14_14_ge_184.hex) | 184 | 2026-12-17 | GitHub |
+| [A(36,14,14)](codes/A_36_14_14_ge_396.hex) | 396 | 2026-12-17 | GitHub |
+| [A(37,14,14)](codes/A_37_14_14_ge_396.hex) | 396 | 2026-12-17 | GitHub |
+| [A(38,14,14)](codes/A_38_14_14_ge_396.hex) | 396 | 2026-12-17 | GitHub |
 | [A(37,8,7)](codes/A_37_8_7_ge_917.hex) | 917 | 2026-12-17 | GitHub |
 | [A(41,8,7)](codes/A_41_8_7_ge_1408.hex) | 1408 | 2026-12-17 | GitHub |
 | [A(42,8,7)](codes/A_42_8_7_ge_1504.hex) | 1504 | 2026-12-17 | GitHub |
@@ -126,7 +127,7 @@ Word lists in hexadecimal, one word per line, bit i = coordinate i, named
 its word list; the distance-4 codes link to their Zenodo archive (below),
 which holds reconstruction and verification scripts.
 
-Every word list in `codes/` can be checked independently. `verify.py` is pure Python 3 with no external dependencies; the full run over all 56 files takes about 25 seconds:
+Every word list in `codes/` can be checked independently. `verify.py` is pure Python 3 with no external dependencies; the full run over all 60/60 takes about 25 seconds:
 
     python3 verify.py
 
@@ -134,14 +135,14 @@ This verifies, directly from the words themselves, the word count, the
 weight of every word, that all words are distinct, and the minimum
 Hamming distance over all pairs.
 
-Expected output (first lines; the full run checks all 56 files):
+Expected output (first lines; the full run checks all 60/60):
 
     $ python3 verify.py
     OK   A_29_10_13_ge_795.hex [A(29,10,13) >= 795]: 795 words, weight 13, minimum distance 10
     OK   A_29_14_12_ge_31.hex [A(29,14,12) >= 31]: 31 words, weight 12, minimum distance 14
     OK   A_30_10_11_ge_532.hex [A(30,10,11) >= 532]: 532 words, weight 11, minimum distance 10
     ...
-    56/56 files verified.
+    60/60 files verified.
 
 ## Related publication
 
