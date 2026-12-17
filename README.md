@@ -181,7 +181,7 @@ please cite this repository:
   month        = dec,
   year         = {2026},
   publisher    = {GitHub},
-  version      = {v1.1},
+  version      = {v1.2},
   url          = {https://github.com/RafaTyro/Constant-weight-code-records}
 }
 ```
