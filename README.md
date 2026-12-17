@@ -3,7 +3,7 @@
 
 # Constant weight code records — Rafael Portugal Porto
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25155104.svg)](https://doi.org/10.5281/zenodo.25155104) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25155104-blue.svg)](https://doi.org/10.5281/zenodo.25155104) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **Status:** 78 improvements published in Prof. Brouwer's table under the label **Por** (8–17 December 2026), including the exact value A(60,10,6) = 110 · Zenodo archive for the 22 distance-4 codes · CC BY 4.0 · independent Python verifier included.
 
