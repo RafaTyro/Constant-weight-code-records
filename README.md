@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Exact value reached: A(60,10,6) = 110.** This construction reaches the known upper bound, so the value is exact. Prof. Brouwer highlighted this in his reply, noting that the upper bound for A(60,10,6) had been reached. Code: codes/A_60_10_6_ge_110.hex
+
 # Constant weight code records — Rafael Portugal Porto
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25155104.svg)](https://doi.org/10.5281/zenodo.25155104) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
