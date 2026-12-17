@@ -4,6 +4,9 @@
 
 **Status:** 82 improvements published in Prof. Brouwer's table under the label **Por** (8–17 December 2026), including the exact value A(60,10,6) = 110 · Zenodo archive for the 22 distance-4 codes · CC BY 4.0 · independent Python verifier included.
 
+> [!IMPORTANT]
+> **Exact value reached: A(60,10,6) = 110.** This construction reaches the known upper bound, so the value is exact. Prof. Brouwer highlighted this in his reply, noting that the upper bound for A(60,10,6) had been reached. Code: `codes/A_60_10_6_ge_110.hex`
+
 Brazilian researcher from Niterói, RJ. Contributor to Prof. Andries
 Brouwer's table of bounds for constant weight codes:
 
@@ -155,7 +158,7 @@ are archived on Zenodo:
 Scope note: the Zenodo archive covers the 22 distance-4 codes, which
 Prof. Brouwer asked to be published externally and referenced from his
 table. This repository holds the complete, updated set of published
-improvements (78 entries, including those 22).
+improvements (82 entries, including those 22).
 
 ## Citation
 
@@ -168,7 +171,7 @@ date of each entry.
 If you use these codes or the verification script in your research,
 please cite this repository:
 
-> Porto, R. P. (2026). *Constant weight code records* (v1.1) [Data set].
+> Porto, R. P. (2026). *Constant weight code records* (v1.2) [Data set].
 > GitHub. https://github.com/RafaTyro/Constant-weight-code-records
 
 ```bibtex
