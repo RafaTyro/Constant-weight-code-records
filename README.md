@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25155104.svg)](https://doi.org/10.5281/zenodo.25155104) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-**Status:** 68 improvements published in Prof. Brouwer's table under the label **Por** (8–13 December 2026) · Zenodo archive for the 22 distance-4 codes · CC BY 4.0 · independent Python verifier included.
+**Status:** 78 improvements published in Prof. Brouwer's table under the label **Por** (8–17 December 2026), including the exact value A(60,10,6) = 110 · Zenodo archive for the 22 distance-4 codes · CC BY 4.0 · independent Python verifier included.
 
 Brazilian researcher from Niterói, RJ. Contributor to Prof. Andries
 Brouwer's table of bounds for constant weight codes:
@@ -93,6 +93,16 @@ witnessed by an explicit word list.
 | [A(29,4,12)](https://doi.org/10.5281/zenodo.25155104) | 1896917 | 2026-12-13 | Zenodo |
 | [A(30,4,9)](https://doi.org/10.5281/zenodo.25155104) | 514266 | 2026-12-13 | Zenodo |
 | [A(30,4,13)](https://doi.org/10.5281/zenodo.25155104) | 4326558 | 2026-12-13 | Zenodo |
+| [A(30,8,7)](codes/A_30_8_7_ge_414.hex) | 414 | 2026-12-17 | GitHub |
+| [A(35,12,12)](codes/A_35_12_12_ge_725.hex) | 725 | 2026-12-17 | GitHub |
+| [A(60,10,6)](codes/A_60_10_6_ge_110.hex) | 110 (exact) | 2026-12-17 | GitHub |
+| [A(35,14,14)](codes/A_35_14_14_ge_184.hex) | 184 | 2026-12-17 | GitHub |
+| [A(37,8,7)](codes/A_37_8_7_ge_917.hex) | 917 | 2026-12-17 | GitHub |
+| [A(41,8,7)](codes/A_41_8_7_ge_1408.hex) | 1408 | 2026-12-17 | GitHub |
+| [A(42,8,7)](codes/A_42_8_7_ge_1504.hex) | 1504 | 2026-12-17 | GitHub |
+| [A(43,8,7)](codes/A_43_8_7_ge_1620.hex) | 1620 | 2026-12-17 | GitHub |
+| [A(24,10,8)](codes/A_24_10_8_ge_41.hex) | 41 | 2026-12-17 | GitHub |
+| [A(17,4,6)](codes/A_17_4_6_ge_858.hex) | 858 | 2026-12-17 | GitHub |
 
 ## Method
 
@@ -113,7 +123,7 @@ Word lists in hexadecimal, one word per line, bit i = coordinate i, named
 its word list; the distance-4 codes link to their Zenodo archive (below),
 which holds reconstruction and verification scripts.
 
-Every word list in `codes/` can be checked independently. `verify.py` is pure Python 3 with no external dependencies; the full run over all 46 files takes about 20 seconds:
+Every word list in `codes/` can be checked independently. `verify.py` is pure Python 3 with no external dependencies; the full run over all 56 files takes about 25 seconds:
 
     python3 verify.py
 
@@ -121,14 +131,14 @@ This verifies, directly from the words themselves, the word count, the
 weight of every word, that all words are distinct, and the minimum
 Hamming distance over all pairs.
 
-Expected output (first lines; the full run checks all 46 files):
+Expected output (first lines; the full run checks all 56 files):
 
     $ python3 verify.py
     OK   A_29_10_13_ge_795.hex [A(29,10,13) >= 795]: 795 words, weight 13, minimum distance 10
     OK   A_29_14_12_ge_31.hex [A(29,14,12) >= 31]: 31 words, weight 12, minimum distance 14
     OK   A_30_10_11_ge_532.hex [A(30,10,11) >= 532]: 532 words, weight 11, minimum distance 10
     ...
-    46/46 files verified.
+    56/56 files verified.
 
 ## Related publication
 
@@ -141,20 +151,20 @@ are archived on Zenodo:
 Scope note: the Zenodo archive covers the 22 distance-4 codes, which
 Prof. Brouwer asked to be published externally and referenced from his
 table. This repository holds the complete, updated set of published
-improvements (68 entries, including those 22).
+improvements (78 entries, including those 22).
 
 ## Citation
 
 In Prof. Brouwer's table
 ([aeb.win.tue.nl/codes/Andw.html](https://aeb.win.tue.nl/codes/Andw.html)),
 these results carry the label **Por** (Rafael Portugal Porto), accepted
-and published 8–13 December 2026; the Published column above gives the
+and published 8–17 December 2026; the Published column above gives the
 date of each entry.
 
 If you use these codes or the verification script in your research,
 please cite this repository:
 
-> Porto, R. P. (2026). *Constant weight code records* (v1.0) [Data set].
+> Porto, R. P. (2026). *Constant weight code records* (v1.1) [Data set].
 > GitHub. https://github.com/RafaTyro/Constant-weight-code-records
 
 ```bibtex
@@ -164,7 +174,7 @@ please cite this repository:
   month        = dec,
   year         = {2026},
   publisher    = {GitHub},
-  version      = {v1.0},
+  version      = {v1.1},
   url          = {https://github.com/RafaTyro/Constant-weight-code-records}
 }
 ```
