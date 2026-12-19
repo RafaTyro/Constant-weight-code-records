@@ -159,6 +159,8 @@ Expected output (first lines; the full run checks all 72/72):
     ...
     72/72 files verified.
 
+72 word lists in this repository + 22 distance-4 codes archived on Zenodo = 94 published improvements.
+
 ## Related publication
 
 The 22 improved lower bounds for A(n,4,w) published on 13 December 2026
