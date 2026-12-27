@@ -14,7 +14,9 @@ constant weight codes improving entries in that table. Prof. Brouwer has
 accepted and published them under the label **Por**. The table below lists
 every published improvement, exactly as published — nothing still awaiting
 publication is included. Some entries were later improved again (by me or by
-others); the live table is the authoritative source.
+others); the live table is the authoritative source. The table is a
+history of published improvements: a cell may appear more than once,
+with the date and bound of each successive improvement.
 
 A binary constant weight code with parameters (n, d, w) is a set
 C of binary vectors of length n (elements of F2^n), each of Hamming
@@ -160,8 +162,9 @@ pairs.
 
 Word lists in hexadecimal, one word per line, bit i = coordinate i, named
 `codes/A_<n>_<d>_<w>_ge_<bound>.hex`. Each row of the table above links to
-its word list; the 22 earlier distance-4 codes link to their Zenodo archive
-(below), which holds reconstruction and verification scripts.
+its word list, except the 22 distance-4 codes of 13 December 2026, which
+link to the Zenodo archive (below) holding their reconstruction and
+verification scripts; all 30 distance-4 codes are in that archive.
 
 Every word list in `codes/` can be checked independently. `verify.py` is pure Python 3 with no external dependencies; the full run checks all 93/93:
 
